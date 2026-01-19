@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+.env
+venv/
+.venv/
+
+# IDEs
+.vscode/
+.idea/
+
+# Project Specific
+available_models.txt
+models_list.txt
+model_test_output.txt
+error.log
+food_labels.json
+nutrivision_food101_mobilenetv2.h5
